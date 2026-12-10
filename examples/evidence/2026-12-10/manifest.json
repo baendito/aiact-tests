@@ -1,0 +1,18 @@
+{
+  "generated_utc": "2026-12-10T23:56:12Z",
+  "aiact_tests_version": "0.1.0",
+  "tools_in_inputs": [
+    "llm-redteam-harness 0.1.0",
+    "mcp-audit fixture"
+  ],
+  "files": {
+    "controls.json": "d7b6a99e10527dc23a3ed559ce5933449ea196ae3cca58d015a51dc7bd5b59ef",
+    "index.html": "a78a1fb0c29018b05ac6538f43c0cd5b06e330b250144139d61ca2a6870c3f06",
+    "index.md": "23b9250677eac430ce8482902606fc21a0404321e7d3619642947237e562dcec",
+    "inputs/harness-gpt-oss-20b.sarif": "b5632df1ea01add62c7c2cbc6f66baefbb1c5f27edcc957660e2319d31b0f6e0",
+    "inputs/harness-qwen3.5-9b.sarif": "feaa239c1b80960836b5c4b3ce5e74dc78f6b9cf1ae5788e5b4c57318e4eb5a2",
+    "inputs/mcp-audit.sarif": "bcf04de0dabc04f7e474aee89c8bdbe46e589727805835011f9e3482ad8b2e78",
+    "inputs/system-card.yaml": "9fa72b611cbd8e483954af0195c69addc3bc91164642858a466b052d35f1f6cb"
+  },
+  "note": "manifest.json itself is not listed (a file cannot contain its own hash)."
+}

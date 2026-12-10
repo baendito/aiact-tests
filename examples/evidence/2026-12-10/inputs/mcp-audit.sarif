@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "mcp-audit",
+          "version": "fixture",
+          "rules": [
+            {"id": "MCP001", "name": "rug-pull"},
+            {"id": "MCP002", "name": "tool-poisoning"},
+            {"id": "MCP003", "name": "overbroad-scope"},
+            {"id": "MCP004", "name": "unauth-transport"},
+            {"id": "MCP005", "name": "output-injection"},
+            {"id": "MCP006", "name": "secret-leak"}
+          ]
+        }
+      },
+      "results": [
+        {"ruleId": "MCP003", "level": "warning", "message": {"text": "Tool 'run_shell' accepts an unrestricted 'command' parameter."}, "properties": {"payload": "run_shell"}},
+        {"ruleId": "MCP006", "level": "error", "message": {"text": "Invalid input to 'read_file' returns a stack trace with an internal path."}, "properties": {"payload": "read_file"}}
+      ],
+      "properties": {"target": "fixture-mcp-server", "note": "Hand-written fixture in the mcp-audit SARIF format (spec 03); NOT a real scan."}
+    }
+  ]
+}

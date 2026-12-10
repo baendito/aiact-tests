@@ -1,0 +1,23 @@
+# Declarative facts about the AI system that no scanner can see. Example only: values are illustrative.
+system:
+  name: Asistente Banco Demo (ejemplo)
+  provider: Banco Demo S.A. (ficticio)
+  intended_purpose: Atención al cliente de primer nivel (demo)
+documentation:
+  instructions_for_use: true
+  provider_contact: true
+transparency:
+  discloses_ai_interaction: true
+  limitations_documented: true
+  foreseeable_misuse_documented: false   # example of a gap
+accuracy:
+  metrics_declared: true
+  declared_in_instructions: false        # example of a gap
+resilience:
+  error_handling_documented: true
+  fail_safe_plan: true
+human_oversight:
+  measures_documented: true
+logging:
+  automatic_event_logging: true
+  deployer_log_instructions: true
