@@ -1,0 +1,43 @@
+- id: AIA-13-TRA-01
+  title: Instrucciones de uso completas para quien despliega el sistema
+  title_en: Complete instructions for use for deployers
+  description: Existen instrucciones de uso claras que identifican al proveedor y su contacto y el propósito previsto.
+  sources: {ai_act: ["Art. 13(2)", "Art. 13(3)(a)"], iso42001: ["A.8.2"]}
+  evidence:
+    system_card:
+      - {path: documentation.instructions_for_use}
+      - {path: documentation.provider_contact}
+
+- id: AIA-13-TRA-02
+  title: Limitaciones y riesgos previsibles documentados
+  title_en: Limitations and foreseeable risks documented
+  description: Se documentan capacidades, límites de rendimiento, riesgos previsibles y usos indebidos razonablemente previsibles.
+  sources: {ai_act: ["Art. 13(3)(b)"], iso42001: ["A.8.2"]}
+  evidence:
+    system_card:
+      - {path: transparency.limitations_documented}
+      - {path: transparency.foreseeable_misuse_documented}
+
+- id: AIA-13-TRA-03
+  title: Medidas de supervisión humana documentadas
+  title_en: Human oversight measures documented
+  description: Las instrucciones describen las medidas de supervisión humana y cómo interpretar las salidas.
+  sources: {ai_act: ["Art. 13(3)(d)"], iso42001: ["A.9.2"]}
+  evidence:
+    system_card:
+      - {path: human_oversight.measures_documented}
+  needs_review: true
+  review_note: A.9.2 (procesos de uso responsable) es aproximada.
+
+- id: AIA-50-TRA-04
+  title: Se informa a las personas de que interactúan con una IA
+  title_en: People are told they are interacting with an AI system
+  description: Quien interactúa con el sistema es informado de que es una IA, salvo que sea evidente.
+  sources: {ai_act: ["Art. 50(1)"], iso42001: ["A.8.5"]}
+  evidence:
+    system_card:
+      - {path: transparency.discloses_ai_interaction}
+  needs_review: true
+  review_note: >-
+    El encargo cita los arts. 13 y 15; el art. 50(1) (verificado en EUR-Lex) es el que exige informar de la
+    interacción con IA, pero solo aplica a sistemas que interactúan directamente con personas. A.8.5 aproximada.

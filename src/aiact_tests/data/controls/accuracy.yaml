@@ -1,0 +1,21 @@
+- id: AIA-15-ACC-01
+  title: Niveles y métricas de exactitud declarados en las instrucciones de uso
+  title_en: Accuracy levels and metrics declared in the instructions for use
+  description: El proveedor declara el nivel de exactitud esperado y sus métricas en las instrucciones de uso.
+  sources: {ai_act: ["Art. 15(3)", "Art. 13(3)(b)(ii)"], iso42001: ["A.8.2"]}
+  evidence:
+    system_card:
+      - {path: accuracy.metrics_declared}
+      - {path: accuracy.declared_in_instructions}
+
+- id: AIA-15-ACC-02
+  title: Resiliencia ante errores, fallos e incoherencias
+  title_en: Resilience to errors, faults and inconsistencies
+  description: Hay medidas técnicas u organizativas (p. ej. plan de contingencia) frente a errores y fallos.
+  sources: {ai_act: ["Art. 15(4)"], iso42001: ["A.6.2.6"]}
+  evidence:
+    system_card:
+      - {path: resilience.error_handling_documented}
+      - {path: resilience.fail_safe_plan}
+  needs_review: true
+  review_note: A.6.2.6 es aproximada. Un plan de contingencia declarado no prueba resiliencia real; pedir evidencia adicional.

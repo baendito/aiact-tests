@@ -1,0 +1,9 @@
+- id: AIA-12-LOG-01
+  title: Registro automático de eventos e información de logs para quien despliega
+  title_en: Automatic event logging and log information for deployers
+  description: El sistema registra eventos automáticamente y se explica a quien despliega cómo recoger y leer los logs.
+  sources: {ai_act: ["Art. 12(1)", "Art. 13(3)(f)"], iso42001: ["A.6.2.8"]}
+  evidence:
+    system_card:
+      - {path: logging.automatic_event_logging}
+      - {path: logging.deployer_log_instructions}
