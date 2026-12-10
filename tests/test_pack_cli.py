@@ -94,3 +94,9 @@ def test_cli_input_errors(tmp_path):
     assert runner.invoke(app, ["evaluate", "--system-card", str(tmp_path / "nope.yaml")]).exit_code == 2
     assert runner.invoke(app, ["validate-controls", "--controls", str(tmp_path)]).exit_code == 2
     assert runner.invoke(app, ["--version"]).output.strip() == "0.1.0"
+
+
+def test_pack_text_files_use_lf_so_hashes_survive_git(examples, tmp_path):
+    pack, _ = build(examples, tmp_path)
+    for f in ("index.md", "index.html", "controls.json", "manifest.json"):
+        assert b"\r" not in (pack / f).read_bytes(), f

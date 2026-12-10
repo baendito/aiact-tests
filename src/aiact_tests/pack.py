@@ -136,8 +136,12 @@ def build_pack(
         used.add(name)
         shutil.copyfile(src, pack / "inputs" / name)
 
-    (pack / "index.md").write_text(render_md(results, runs, generated, system), encoding="utf-8")
-    (pack / "index.html").write_text(render_html(results, runs, generated, system), encoding="utf-8")
+    (pack / "index.md").write_text(
+        render_md(results, runs, generated, system), encoding="utf-8", newline="\n"
+    )
+    (pack / "index.html").write_text(
+        render_html(results, runs, generated, system), encoding="utf-8", newline="\n"
+    )
     (pack / "controls.json").write_text(
         json.dumps(
             {
@@ -152,6 +156,7 @@ def build_pack(
         )
         + "\n",
         encoding="utf-8",
+        newline="\n",
     )
     files = sorted(p for p in pack.rglob("*") if p.is_file())
     manifest = {
@@ -161,7 +166,7 @@ def build_pack(
         "files": {p.relative_to(pack).as_posix(): sha256(p) for p in files},
         "note": "manifest.json itself is not listed (a file cannot contain its own hash).",
     }
-    (pack / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    (pack / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8", newline="\n")
 
     if make_zip:
         zpath = pack.with_suffix(".zip")

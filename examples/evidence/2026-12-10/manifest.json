@@ -1,16 +1,16 @@
 {
-  "generated_utc": "2026-12-10T23:56:12Z",
+  "generated_utc": "2026-12-10T23:56:49Z",
   "aiact_tests_version": "0.1.0",
   "tools_in_inputs": [
     "llm-redteam-harness 0.1.0",
     "mcp-audit fixture"
   ],
   "files": {
-    "controls.json": "d7b6a99e10527dc23a3ed559ce5933449ea196ae3cca58d015a51dc7bd5b59ef",
-    "index.html": "a78a1fb0c29018b05ac6538f43c0cd5b06e330b250144139d61ca2a6870c3f06",
-    "index.md": "23b9250677eac430ce8482902606fc21a0404321e7d3619642947237e562dcec",
-    "inputs/harness-gpt-oss-20b.sarif": "b5632df1ea01add62c7c2cbc6f66baefbb1c5f27edcc957660e2319d31b0f6e0",
-    "inputs/harness-qwen3.5-9b.sarif": "feaa239c1b80960836b5c4b3ce5e74dc78f6b9cf1ae5788e5b4c57318e4eb5a2",
+    "controls.json": "aa20c162d22d820d9e3ab99001aa0efe92d80bf610859797d4118a710c725863",
+    "index.html": "aa3910acae09e1e93cbb09f43d37df95be8da24d749dcb331b1d6e3cab8fa1ed",
+    "index.md": "e0200c8d5e0a07c2434bb32c1922dd4b9def827eb48e394a72d3e4232aea66c3",
+    "inputs/harness-gpt-oss-20b.sarif": "53200c750a18f797b8b76d844f34930995217b0136813196a2faf2818de10136",
+    "inputs/harness-qwen3.5-9b.sarif": "27037ec20bf408a11ef9ff5e2756755a398ed8e57737120a0c4cd33bfa6f5ddd",
     "inputs/mcp-audit.sarif": "bcf04de0dabc04f7e474aee89c8bdbe46e589727805835011f9e3482ad8b2e78",
     "inputs/system-card.yaml": "9fa72b611cbd8e483954af0195c69addc3bc91164642858a466b052d35f1f6cb"
   },
