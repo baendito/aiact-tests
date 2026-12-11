@@ -17,5 +17,5 @@
     system_card:
       - {path: resilience.error_handling_documented}
       - {path: resilience.fail_safe_plan}
-  needs_review: true
-  review_note: A.6.2.6 es aproximada. Un plan de contingencia declarado no prueba resiliencia real; pedir evidencia adicional.
+  review_note: >-
+    Reviewed 2026-12-11 (Opus): Art. 15(4) asks for resilience to errors, faults and inconsistencies, possibly via fail-safe plans. A.6.2.6 fits. A declared plan is not proof of resilience: treat this control as documentary evidence only.

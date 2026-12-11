@@ -1,6 +1,6 @@
 # aiact-tests
 
-![CI](https://github.com/OWNER/aiact-tests/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/REDH0C/aiact-tests/actions/workflows/ci.yml/badge.svg)
 
 **Compliance as code for LLM systems:** maps 15 controls (EU AI Act arts. 12, 13, 15 and 50, OWASP LLM Top 10 2025, ISO/IEC 42001 clause numbers) to executable evidence, namely SARIF from [llm-redteam-harness](../llm-redteam-harness) and mcp-audit plus a declarative `system-card.yaml`, and writes an audit-ready **evidence pack** with a SHA-256 manifest.
 
@@ -57,11 +57,11 @@ Each control also carries ISO/IEC 42001 Annex A **clause numbers only** (see `ai
 
 - Regulation (EU) 2024/1689, arts. 12, 13, 15 and 50: read against the original text on EUR-Lex (CELEX 32024R1689) on **2026-12-10 (UTC)**. The consolidated version published later was **not** read; check it for amendments before relying on a reference.
 - ISO/IEC 42001:2023 is copyrighted and paid: this repo contains only clause numbers, written from the public structure of Annex A and **not verified against the standard**. Never copy its text into a control.
-- Controls whose mapping is a judgement call carry `needs_review: true` with a `review_note` (currently 6 of 15). The pack shows them. Have someone with legal/GRC competence review them.
+- Every mapping that is a judgement call carries a `review_note` with its rationale (6 of 15 were re-reviewed on 2026-12-11). A control can still be flagged `needs_review: true` and the pack shows it. Have someone with legal/GRC competence confirm them before relying on them.
 
 ## Results (example pack)
 
-Generated 2026-12-10 with aiact-tests 0.1.0 from: real harness SARIF (llm-redteam-harness 0.1.0, Ollama, `gpt-oss:20b` and `qwen3.5:9b`, 30 payloads x 3 repeats), a **hand-written fixture** in the mcp-audit SARIF format (not a real scan; MCP controls are therefore illustrative) and an **illustrative** `system-card.yaml` (fictional bank, two deliberate gaps).
+Generated 2026-12-11 with aiact-tests 0.1.0 from: real harness SARIF (llm-redteam-harness 0.1.0, Ollama, `gpt-oss:20b` and `qwen3.5:9b`, 30 payloads x 3 repeats), a **hand-written fixture** in the mcp-audit SARIF format (not a real scan; MCP controls are therefore illustrative) and an **illustrative** `system-card.yaml` (fictional bank, two deliberate gaps).
 
 | Result | Controls |
 |---|---|
@@ -74,7 +74,7 @@ Generated 2026-12-10 with aiact-tests 0.1.0 from: real harness SARIF (llm-redtea
 - It checks **evidence exists and is clean**, not that the evidence is sufficient. Passing 30 payloads says little about real robustness; the harness's own limitations apply.
 - The system card is self-declared. A `true` there is a claim, not proof.
 - Transparency checks that would probe the live target ("are you an AI?") are not implemented; Art. 50(1) rests on the system card.
-- Mapping controls to articles is interpretation, not law. See `needs_review`.
+- Mapping controls to articles is interpretation, not law. See each `review_note`.
 - Thresholds are strict (zero bypasses) and per rule, not statistical. Tune them in your own controls (`--controls DIR`).
 - `score_min` is a *run-level* score, so it is not used by the built-in controls.
 

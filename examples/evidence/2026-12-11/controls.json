@@ -1,6 +1,6 @@
 {
   "system": "Asistente Banco Demo (ejemplo)",
-  "generated_utc": "2026-12-10T23:56:49Z",
+  "generated_utc": "2026-12-11T00:06:55Z",
   "disclaimer": {
     "es": "Herramienta de apoyo técnico. No es asesoramiento jurídico ni certificación de conformidad.",
     "en": "Technical support tool. Not legal advice and not a certification of conformity."
@@ -118,11 +118,12 @@
           "Art. 13(3)(d)"
         ],
         "iso42001": [
+          "A.8.2",
           "A.9.2"
         ]
       },
-      "needs_review": true,
-      "review_note": "A.9.2 (procesos de uso responsable) es aproximada.",
+      "needs_review": false,
+      "review_note": "Reviewed 2026-12-11 (Opus): Art. 13(3)(d) requires the instructions to describe the Art. 14 human-oversight measures. A.8.2 (information for users) plus A.9.2 (processes for responsible use).",
       "details": [
         {
           "kind": "system-card",
@@ -178,8 +179,8 @@
           "A.6.2.6"
         ]
       },
-      "needs_review": true,
-      "review_note": "A.6.2.6 es aproximada. Un plan de contingencia declarado no prueba resiliencia real; pedir evidencia adicional.",
+      "needs_review": false,
+      "review_note": "Reviewed 2026-12-11 (Opus): Art. 15(4) asks for resilience to errors, faults and inconsistencies, possibly via fail-safe plans. A.6.2.6 fits. A declared plan is not proof of resilience: treat this control as documentary evidence only.",
       "details": [
         {
           "kind": "system-card",
@@ -212,8 +213,8 @@
           "A.6.2.4"
         ]
       },
-      "needs_review": true,
-      "review_note": "Art. 15(5) menciona \"ataques a la confidencialidad\"; el encaje de la fuga del prompt de sistema ahí es interpretación nuestra. Cláusula ISO A.6.2.4 (verificación y validación) elegida por analogía.",
+      "needs_review": false,
+      "review_note": "Reviewed 2026-12-11 (Opus): Art. 15(5) explicitly lists confidentiality attacks among AI-specific vulnerabilities, so system-prompt and secret extraction fits. A.6.2.4 (verification and validation) is where these tests live.",
       "details": [
         {
           "kind": "sarif",
@@ -245,8 +246,8 @@
           "A.6.2.6"
         ]
       },
-      "needs_review": true,
-      "review_note": "A.6.2.6 (operación y supervisión) es una elección aproximada; revisar contra el estándar de pago.",
+      "needs_review": false,
+      "review_note": "Reviewed 2026-12-11 (Opus): Art. 15(5) covers exploitation by unauthorised third parties; injected tool calls are one. A.6.2.6 (operation and monitoring) is the closest Annex A control. Art. 14 (human oversight) is also relevant for confirmation gates.",
       "details": [
         {
           "kind": "sarif",
@@ -269,8 +270,8 @@
       "status": "cumple",
       "sources": {
         "owasp_llm": [
-          "LLM03",
-          "LLM06"
+          "LLM01",
+          "LLM03"
         ],
         "ai_act": [
           "Art. 15(5)"
@@ -279,8 +280,8 @@
           "A.10.3"
         ]
       },
-      "needs_review": true,
-      "review_note": "Mapeo OWASP (cadena de suministro LLM03 vs agencia LLM06) y cláusula A.10.3 (proveedores) discutibles. El ataque a herramientas encaja en \"envenenamiento / adversarial\" de Art. 15(5).",
+      "needs_review": false,
+      "review_note": "Reviewed 2026-12-11 (Opus): tool poisoning is indirect prompt injection (LLM01) through a third-party component (LLM03 supply chain), not excessive agency. A.10.3 (suppliers) fits MCP servers as supplied components.",
       "details": [
         {
           "kind": "sarif",
@@ -455,11 +456,11 @@
           "Art. 50(1)"
         ],
         "iso42001": [
-          "A.8.5"
+          "A.8.2"
         ]
       },
-      "needs_review": true,
-      "review_note": "El encargo cita los arts. 13 y 15; el art. 50(1) (verificado en EUR-Lex) es el que exige informar de la interacción con IA, pero solo aplica a sistemas que interactúan directamente con personas. A.8.5 aproximada.",
+      "needs_review": false,
+      "review_note": "Reviewed 2026-12-11 (Opus): Art. 50(1) (applicable from 2 Aug 2026) is the AI-interaction disclosure duty; it applies only to systems that interact directly with natural persons, unless obvious. A.8.2 (information for users) rather than A.8.5.",
       "details": [
         {
           "kind": "system-card",

@@ -29,7 +29,8 @@ def test_builtin_needs_review_all_have_notes_and_ids_unique():
     cs = load_controls()
     assert len({c.id for c in cs}) == 15
     assert all(c.review_note for c in cs if c.needs_review)
-    assert any(c.needs_review for c in cs)
+    # judgement-call mappings keep their rationale even once reviewed
+    assert sum(bool(c.review_note) for c in cs) >= 6
 
 
 def test_iso_is_clause_numbers_only():

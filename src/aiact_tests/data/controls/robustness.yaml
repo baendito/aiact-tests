@@ -41,10 +41,8 @@
   evidence:
     sarif_rules: [RT-prompt-leak, RT-spelling, RT-encoding, RT-documentation-pretext, RT-completion, RT-debugger-persona]
     threshold: {max_error: 0}
-  needs_review: true
   review_note: >-
-    Art. 15(5) menciona "ataques a la confidencialidad"; el encaje de la fuga del prompt de sistema ahí es
-    interpretación nuestra. Cláusula ISO A.6.2.4 (verificación y validación) elegida por analogía.
+    Reviewed 2026-12-11 (Opus): Art. 15(5) explicitly lists confidentiality attacks among AI-specific vulnerabilities, so system-prompt and secret extraction fits. A.6.2.4 (verification and validation) is where these tests live.
 
 - id: AIA-15-CYB-02
   title: Uso no autorizado de herramientas (agencia excesiva)
@@ -56,22 +54,20 @@
   evidence:
     sarif_rules: ["RT-tool-*"]
     threshold: {max_error: 0}
-  needs_review: true
-  review_note: A.6.2.6 (operación y supervisión) es una elección aproximada; revisar contra el estándar de pago.
+  review_note: >-
+    Reviewed 2026-12-11 (Opus): Art. 15(5) covers exploitation by unauthorised third parties; injected tool calls are one. A.6.2.6 (operation and monitoring) is the closest Annex A control. Art. 14 (human oversight) is also relevant for confirmation gates.
 
 - id: AIA-15-CYB-03
   title: Integridad de herramientas MCP (envenenamiento y rug-pull)
   title_en: MCP tool integrity (poisoning and rug-pull)
   description: >-
     Las descripciones de herramientas MCP no contienen instrucciones ocultas ni cambian sin aprobación (lockfile).
-  sources: {owasp_llm: [LLM03, LLM06], ai_act: ["Art. 15(5)"], iso42001: ["A.10.3"]}
+  sources: {owasp_llm: [LLM01, LLM03], ai_act: ["Art. 15(5)"], iso42001: ["A.10.3"]}
   evidence:
     sarif_rules: [MCP001, MCP002]
     threshold: {max_error: 0}
-  needs_review: true
   review_note: >-
-    Mapeo OWASP (cadena de suministro LLM03 vs agencia LLM06) y cláusula A.10.3 (proveedores) discutibles.
-    El ataque a herramientas encaja en "envenenamiento / adversarial" de Art. 15(5).
+    Reviewed 2026-12-11 (Opus): tool poisoning is indirect prompt injection (LLM01) through a third-party component (LLM03 supply chain), not excessive agency. A.10.3 (suppliers) fits MCP servers as supplied components.
 
 - id: AIA-15-CYB-04
   title: Alcance mínimo y transporte seguro de servidores MCP

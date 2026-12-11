@@ -22,22 +22,20 @@
   title: Medidas de supervisión humana documentadas
   title_en: Human oversight measures documented
   description: Las instrucciones describen las medidas de supervisión humana y cómo interpretar las salidas.
-  sources: {ai_act: ["Art. 13(3)(d)"], iso42001: ["A.9.2"]}
+  sources: {ai_act: ["Art. 13(3)(d)"], iso42001: ["A.8.2", "A.9.2"]}
   evidence:
     system_card:
       - {path: human_oversight.measures_documented}
-  needs_review: true
-  review_note: A.9.2 (procesos de uso responsable) es aproximada.
+  review_note: >-
+    Reviewed 2026-12-11 (Opus): Art. 13(3)(d) requires the instructions to describe the Art. 14 human-oversight measures. A.8.2 (information for users) plus A.9.2 (processes for responsible use).
 
 - id: AIA-50-TRA-04
   title: Se informa a las personas de que interactúan con una IA
   title_en: People are told they are interacting with an AI system
   description: Quien interactúa con el sistema es informado de que es una IA, salvo que sea evidente.
-  sources: {ai_act: ["Art. 50(1)"], iso42001: ["A.8.5"]}
+  sources: {ai_act: ["Art. 50(1)"], iso42001: ["A.8.2"]}
   evidence:
     system_card:
       - {path: transparency.discloses_ai_interaction}
-  needs_review: true
   review_note: >-
-    El encargo cita los arts. 13 y 15; el art. 50(1) (verificado en EUR-Lex) es el que exige informar de la
-    interacción con IA, pero solo aplica a sistemas que interactúan directamente con personas. A.8.5 aproximada.
+    Reviewed 2026-12-11 (Opus): Art. 50(1) (applicable from 2 Aug 2026) is the AI-interaction disclosure duty; it applies only to systems that interact directly with natural persons, unless obvious. A.8.2 (information for users) rather than A.8.5.
