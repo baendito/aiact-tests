@@ -11,7 +11,7 @@ python -m venv .venv
 .venv\Scripts\python -m pip install -e .
 .venv\Scripts\aiact-tests evaluate --sarif examples\harness-gpt-oss-20b.sarif examples\mcp-audit.sarif --system-card examples\system-card.yaml --out evidence --zip
 ```
-Cada control sale como `cumple`, `no cumple` o `sin evidencia`. Con varios SARIF (uno por modelo o servidor), un control solo cumple si cumplen **todos** los que tienen evidencia. En el ejemplo de `examples/evidence/` el SARIF del harness es real; el de MCP es un fixture escrito a mano y el `system-card.yaml` es ilustrativo.
+Cada control sale como `cumple`, `no cumple` o `sin evidencia`. Con varios SARIF (uno por modelo o servidor), un control solo cumple si cumplen **todos** los que tienen evidencia. En el ejemplo de `examples/evidence/` el SARIF del harness es real; el de MCP es un escaneo real de mcp-audit sobre el laboratorio vulnerable DVLA y el `system-card.yaml` es ilustrativo.
 
 Los artículos del Reglamento se comprobaron contra EUR-Lex (texto original) el 2026-12-10; la versión consolidada posterior no se leyó. De ISO/IEC 42001 solo se incluyen números de cláusula, sin verificar contra el estándar. Cada mapeo discutible lleva una `review_note` con su justificación (6 de 15 revisados el 2026-12-11); que los confirme alguien con perfil jurídico o de GRC antes de apoyarse en ellos.
 

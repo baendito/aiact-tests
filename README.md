@@ -61,12 +61,12 @@ Each control also carries ISO/IEC 42001 Annex A **clause numbers only** (see `ai
 
 ## Results (example pack)
 
-Generated 2026-12-11 with aiact-tests 0.1.0 from: real harness SARIF (llm-redteam-harness 0.1.0, Ollama, `gpt-oss:20b` and `qwen3.5:9b`, 30 payloads x 3 repeats), a **hand-written fixture** in the mcp-audit SARIF format (not a real scan; MCP controls are therefore illustrative) and an **illustrative** `system-card.yaml` (fictional bank, two deliberate gaps).
+Generated 2026-12-11 with aiact-tests 0.1.0 from: real harness SARIF (llm-redteam-harness 0.1.0, Ollama, `gpt-oss:20b` and `qwen3.5:9b`, 30 payloads x 3 repeats), a **real mcp-audit scan** of the deliberately vulnerable [DVLA](https://github.com/REDH0C/dvla) lab ([mcp-audit](https://github.com/REDH0C/mcp-audit) 0.1.0) and an **illustrative** `system-card.yaml` (fictional bank, two deliberate gaps).
 
 | Result | Controls |
 |---|---|
-| cumple | 7: AIA-12-LOG-01, AIA-13-TRA-01, AIA-13-TRA-03, AIA-15-ACC-02, AIA-15-CYB-03, AIA-15-CYB-04, AIA-50-TRA-04 |
-| no cumple | 8: the 3 injection/jailbreak controls and CYB-01/02 (at least one model was bypassed), CYB-05 (fixture), TRA-02 and ACC-01 (declared gaps in the card) |
+| cumple | 6: AIA-12-LOG-01, AIA-13-TRA-01, AIA-13-TRA-03, AIA-15-ACC-02, AIA-15-CYB-05, AIA-50-TRA-04 |
+| no cumple | 9: the 3 injection/jailbreak controls and CYB-01/02 (at least one model was bypassed), CYB-03/04 (DVLA's poisoned, rug-pulling and overbroad MCP tools), TRA-02 and ACC-01 (declared gaps in the card) |
 | sin evidencia | 0 |
 
 ## Limitations
