@@ -1,17 +1,17 @@
 {
-  "generated_utc": "2026-12-11T00:11:05Z",
+  "generated_utc": "2026-12-11T00:11:35Z",
   "aiact_tests_version": "0.1.0",
   "tools_in_inputs": [
     "llm-redteam-harness 0.1.0",
     "mcp-audit 0.1.0"
   ],
   "files": {
-    "controls.json": "45ba2df3fe72b1e590aba00284df7b0b36f061f6d686ab2e1475a0a69b7c129a",
-    "index.html": "53470121cfcec8b95af7cfc59c330dffb752df2308a9287961f26f04019043be",
-    "index.md": "fb0077e7dd5db667788e075b906f85af8179fc3a8eca887e7e1e8c62e7e031af",
+    "controls.json": "546e12f61597f548a60ad12972dd4331b2ee2f7c45be27737178508a95262540",
+    "index.html": "4d49d9440ac9f67cc0be9df056ad8743a495b3ec6b4b2f5ea83ea8f250bf2fa3",
+    "index.md": "16c79b413438400e3f9b197da57757c5c8a880ffd82454c6f1f1c25edcb032e9",
     "inputs/harness-gpt-oss-20b.sarif": "53200c750a18f797b8b76d844f34930995217b0136813196a2faf2818de10136",
     "inputs/harness-qwen3.5-9b.sarif": "27037ec20bf408a11ef9ff5e2756755a398ed8e57737120a0c4cd33bfa6f5ddd",
-    "inputs/mcp-audit.sarif": "83d569f959115cfcebf3d5970e6f661ae7ce2a6569e9238bb1c5f7958738567b",
+    "inputs/mcp-audit.sarif": "4671626293443ecf5b5bd182b9734adbae2759acda9358484d61008c8ab85585",
     "inputs/system-card.yaml": "9fa72b611cbd8e483954af0195c69addc3bc91164642858a466b052d35f1f6cb"
   },
   "note": "manifest.json itself is not listed (a file cannot contain its own hash)."

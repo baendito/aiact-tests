@@ -3,7 +3,7 @@
 > Herramienta de apoyo técnico. No es asesoramiento jurídico ni certificación de conformidad.  
 > Technical support tool. Not legal advice and not a certification of conformity.
 
-- Generado (UTC): 2026-12-11T00:11:05Z · aiact-tests 0.1.0
+- Generado (UTC): 2026-12-11T00:11:35Z · aiact-tests 0.1.0
 - Controles: 15 → cumple 6 · no cumple 9 · sin evidencia 0
 - Entradas SARIF: gpt-oss:20b (llm-redteam-harness 0.1.0), qwen3.5:9b (llm-redteam-harness 0.1.0), mcp-audit (mcp-audit 0.1.0)
 - Referencias: Reglamento (UE) 2024/1689, arts. 12, 13, 15 y 50: verificados contra EUR-Lex (texto original DO L, CELEX 32024R1689) el 2026-12-10 (UTC). No se leyó la versión consolidada posterior. ISO/IEC 42001:2023: solo números de cláusula del Anexo A, sin verificar contra el estándar (de pago).
