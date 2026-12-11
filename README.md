@@ -19,7 +19,7 @@ python -m venv .venv
 ```
 You get `evidence/<UTC date>/` with `index.md`, `index.html` (status per control), `controls.json`, the input files copied under `inputs/`, and `manifest.json` (SHA-256 of every file, tool versions, UTC time), plus an optional `.zip`. A ready-made example is in [`examples/evidence/`](examples/evidence/).
 
-> GIF de demo: pendiente (grabar con `vhs` o ScreenToGif).
+![aiact-tests evaluate: control status from real harness and mcp-audit SARIF](docs/demo.svg)
 
 ## How it works
 
