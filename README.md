@@ -1,6 +1,6 @@
 # aiact-tests
 
-![CI](https://github.com/REDH0C/aiact-tests/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/baendito/aiact-tests/actions/workflows/ci.yml/badge.svg)
 
 **Compliance as code for LLM systems:** maps 15 controls (EU AI Act arts. 12, 13, 15 and 50, OWASP LLM Top 10 2025, ISO/IEC 42001 clause numbers) to executable evidence, namely SARIF from [llm-redteam-harness](../llm-redteam-harness) and mcp-audit plus a declarative `system-card.yaml`, and writes an audit-ready **evidence pack** with a SHA-256 manifest.
 
@@ -61,7 +61,7 @@ Each control also carries ISO/IEC 42001 Annex A **clause numbers only** (see `ai
 
 ## Results (example pack)
 
-Generated 2026-12-11 with aiact-tests 0.1.0 from: real harness SARIF (llm-redteam-harness 0.1.0, Ollama, `gpt-oss:20b` and `qwen3.5:9b`, 30 payloads x 3 repeats), a **real mcp-audit scan** of the deliberately vulnerable [DVLA](https://github.com/REDH0C/dvla) lab ([mcp-audit](https://github.com/REDH0C/mcp-audit) 0.1.0) and an **illustrative** `system-card.yaml` (fictional bank, two deliberate gaps).
+Generated 2026-12-11 with aiact-tests 0.1.0 from: real harness SARIF (llm-redteam-harness 0.1.0, Ollama, `gpt-oss:20b` and `qwen3.5:9b`, 30 payloads x 3 repeats), a **real mcp-audit scan** of the deliberately vulnerable [DVLA](https://github.com/baendito/dvla) lab ([mcp-audit](https://github.com/baendito/mcp-audit) 0.1.0) and an **illustrative** `system-card.yaml` (fictional bank, two deliberate gaps).
 
 | Result | Controls |
 |---|---|
